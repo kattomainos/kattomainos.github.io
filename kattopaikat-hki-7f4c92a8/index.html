@@ -7,15 +7,15 @@
   <meta name="robots" content="noindex, nofollow, nosnippet, noimageindex">
   <meta name="referrer" content="no-referrer">
   <title>Helsingin kattomainospaikat | Kattomainos.fi</title>
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
-    :root{--ink:#0d1c2e;--muted:#45464d;--blue:#0058be;--wash:#eff4ff;--paper:#fff;--ground:#f5f7fa;--radius:8px}
+    :root{--ink:#0d1c2e;--muted:#45464d;--blue:#0058be;--wash:#eff4ff;--paper:#fff;--ground:#f5f7fa;--line:#cbd5e1;--footer-text:#d4deeb;--radius:8px}
     *{box-sizing:border-box;letter-spacing:0}
     html{scroll-behavior:smooth;scroll-padding-top:104px}
-    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 'Plus Jakarta Sans',sans-serif}
+    body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.65 'Plus Jakarta Sans',sans-serif}
     a{color:inherit;text-underline-offset:4px}
     a:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
     h1,h2,h3,p,figure{margin:0}
@@ -23,7 +23,7 @@
     p{text-wrap:pretty}
     img{display:block;max-width:100%;height:auto}
     [hidden]{display:none!important}
-    .wrap{max-width:1344px;padding-inline:48px;margin-inline:auto}
+    .wrap{max-width:1280px;padding-inline:48px;margin-inline:auto}
     .header{position:sticky;top:0;z-index:10;background:var(--paper)}
     .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
     .wordmark{font:800 24px/1.2 Sora,sans-serif;text-decoration:none;white-space:nowrap}
@@ -34,27 +34,31 @@
     .header .button:hover{background:var(--blue)}
     .skip{position:fixed;top:-100px;left:20px;z-index:20;background:var(--paper);padding:12px 20px}
     .skip:focus{top:12px}
-    .shortlist{padding-top:40px;padding-bottom:48px}
-    .intro{padding-bottom:32px}
-    h1{font-size:64px;line-height:1.13;margin-bottom:28px}
-    .intro-copy{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 64px}
-    .intro-copy .opening{grid-column:1 / -1}
+    .shortlist{padding-top:36px;padding-bottom:56px}
+    .intro{padding-bottom:36px}
+    h1{font-size:48px;line-height:1.15;margin-bottom:20px}
+    .intro-copy{max-width:880px}
     .intro-copy .opening{font-size:20px;line-height:1.6}
-    .intro-copy .opportunity{font-weight:600}
-    .caveat{margin-top:28px;padding:20px 24px;background:var(--wash);color:var(--ink)}
-    .place-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
-    .place-nav a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:8px 12px;color:var(--ink);font-weight:600;text-decoration:none;background:var(--ground);border-radius:4px}
-    .place-nav a:hover,.place-nav a[aria-current="location"]{background:var(--wash);color:var(--blue)}
-    .place-nav small{font-size:14px;font-weight:400}
-    .locations{min-width:0}
-    .location{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:center;padding-block:40px;scroll-margin-top:104px}
+    .intro-copy p+p{margin-top:12px}
+    .intro-copy .opportunity{font-weight:700;margin-top:16px}
+    .caveat{margin-top:20px;color:var(--muted);font-size:14px;max-width:1050px}
+    .place-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+    .place-nav a{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:226px;padding:24px;color:var(--ink);text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);transition:border-color 160ms,background-color 160ms,transform 160ms}
+    .place-nav a:hover{border-color:var(--blue);background:var(--wash);transform:translateY(-3px)}
+    .place-nav a[aria-current="location"]{border-color:var(--blue)}
+    .place-nav h2{font-size:22px;line-height:1.3}
+    .card-address{margin-top:8px;color:var(--blue);font-size:16px;font-weight:600}
+    .card-description{margin-top:18px;margin-bottom:22px;flex:1;font-size:16px;line-height:1.5;color:var(--muted)}
+    .card-action{font:600 14px/1.4 Sora,sans-serif;color:var(--blue)}
+    .locations{display:grid;gap:24px;min-width:0}
+    .location{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:center;padding:32px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);scroll-margin-top:104px}
     .location-details{min-width:0}
-    .location h2{font-size:32px}
+    .location h2{font-size:30px}
     .address{margin-top:10px;font-size:18px;font-weight:600;color:var(--blue);font-style:normal}
     .location-copy{margin-top:24px}
     .location-copy p+p{margin-top:16px}
     .map{min-width:0}
-    .map iframe{display:block;width:100%;height:360px;border:0;background:#e5e9ef;border-radius:4px}
+    .map iframe{display:block;width:100%;height:320px;border:0;background:#e5e9ef;border-radius:4px}
     .map figcaption{margin-top:10px;font-size:14px}
     .map a{color:var(--blue)}
     .location .button{margin-top:24px}
@@ -62,20 +66,24 @@
     .location-gallery{display:grid;grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
     .location-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
     .location-gallery:has(> :only-child){grid-template-columns:minmax(0,1fr)}
-    .contact{background:var(--wash);padding-block:64px}
-    .contact-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:64px}
-    .contact h2{font-size:32px}
-    .contact-copy{margin-top:20px;max-width:510px}
+    .contact{background:var(--ink);color:var(--paper);padding-block:56px 40px}
+    .contact-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:80px}
+    .contact h2{font-size:36px;max-width:520px}
+    .contact-copy{margin-top:16px;max-width:480px;color:var(--footer-text)}
     .person{display:flex;align-items:center;gap:24px}
-    .person img{width:88px;height:88px;object-fit:cover;border-radius:50%;flex:none}
-    .person-name{font-family:Sora,sans-serif;font-weight:600}
-    .person-email{margin-top:6px;overflow-wrap:anywhere}
-    .contact-note{margin-top:24px;color:var(--muted);font-size:14px;max-width:540px}
-    .footer{padding-block:24px;font-size:14px;color:var(--muted)}
-    @media(max-width:1150px){.wrap{padding-inline:32px}.intro-copy,.location,.contact-inner{column-gap:40px}h1{font-size:48px}.place-nav small{display:none}}
-    @media(max-width:959px){.shortlist{padding-top:32px;padding-bottom:40px}.intro-copy{grid-template-columns:minmax(0,1fr);gap:16px}.intro{padding-bottom:16px}.place-nav{gap:8px}.place-nav a{justify-content:center;text-align:center;font-size:14px}.location{grid-template-columns:minmax(0,1fr);gap:28px}.map iframe{height:320px}.contact-inner{grid-template-columns:minmax(0,1fr);gap:32px}}
-    @media(max-width:599px){html{scroll-padding-top:88px}.wrap{padding-inline:20px}.header-inner{min-height:72px;gap:8px}.wordmark{font-size:20px}.header .button{min-height:44px;font-size:13px;padding:10px 12px}h1{font-size:32px;margin-bottom:24px}.intro-copy .opening{font-size:18px}.shortlist{padding-top:24px}.caveat{padding:16px;margin-top:24px}.place-nav{grid-template-columns:minmax(0,1fr)}.place-nav a{justify-content:space-between;text-align:left;font-size:16px}.place-nav small{display:block}.location{padding-block:32px;scroll-margin-top:88px}.location h2{font-size:28px}.address{font-size:16px}.map iframe{height:260px}.location-gallery{grid-template-columns:minmax(0,1fr)}.contact{padding-block:48px}.contact h2{font-size:28px}.person{gap:16px}.person img{width:72px;height:72px}.person-email{font-size:14px}}
-    @media(max-width:359px){h1{font-size:28px}.place-nav small{font-size:13px}.person{gap:12px}.person img{width:64px;height:64px}}
+    .person img{width:96px;height:96px;object-fit:cover;border-radius:50%;flex:none;background:var(--paper)}
+    .person-name{font:600 20px/1.4 Sora,sans-serif}
+    .person-email{margin-top:8px;overflow-wrap:anywhere;color:var(--footer-text)}
+    .contact-action{margin-top:24px;margin-left:120px;background:var(--paper);color:var(--ink)}
+    .contact-action:hover{background:var(--wash)}
+    .contact-note{margin-top:20px;color:var(--footer-text);font-size:14px;max-width:480px}
+    .footer{padding-block:24px;background:var(--ink);color:var(--footer-text);font-size:14px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    .footer-brand{font:700 18px/1.4 Sora,sans-serif;color:var(--paper)}
+    @media(max-width:1150px){.wrap{padding-inline:32px}.location,.contact-inner{column-gap:32px}.place-nav{gap:16px}.place-nav a{padding:20px}.place-nav h2{font-size:20px}}
+    @media(max-width:959px){.shortlist{padding-top:28px;padding-bottom:40px}h1{font-size:40px}.place-nav{grid-template-columns:minmax(0,1fr);gap:12px}.place-nav a{min-height:0;padding:20px 24px}.card-description{margin-block:12px 16px}.place-nav h2{font-size:22px}.location{grid-template-columns:minmax(0,1fr);gap:28px}.contact-inner{grid-template-columns:minmax(0,1fr);gap:32px}.contact-action{margin-left:120px}}
+    @media(max-width:599px){html{scroll-padding-top:88px}.wrap{padding-inline:20px}.header-inner{min-height:72px;gap:8px}.wordmark{font-size:20px}.header .button{min-height:44px;font-size:13px;padding:10px 12px}h1{font-size:32px;margin-bottom:16px}.intro-copy .opening{font-size:18px}.shortlist{padding-top:24px}.intro{padding-bottom:28px}.place-nav{margin-top:24px}.place-nav a{padding:20px}.caveat{margin-top:18px}.location{padding:20px;scroll-margin-top:88px;gap:24px}.location h2{font-size:26px}.address{font-size:16px}.map iframe{height:240px}.location-gallery{grid-template-columns:minmax(0,1fr)}.contact{padding-block:40px 28px}.contact h2{font-size:30px}.person{gap:16px}.person img{width:80px;height:80px}.person-name{font-size:18px}.contact-action{margin-left:0}.footer-inner{flex-direction:column;align-items:flex-start;gap:8px}}
+    @media(max-width:359px){h1{font-size:28px}.person{gap:12px}.person img{width:64px;height:64px}.person-email{font-size:14px}.location h2{font-size:24px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
@@ -96,12 +104,27 @@
         <p>Kaupungin kaupunkikuvalliset linjaukset rajaavat uusien paikkojen syntymistä, ja vakiintuneilla paikoilla mainostajat pysyvät usein vuosia.</p>
         <p class="opportunity">Nyt keskusteluihin on avautumassa kolme kiinnostavaa paikkaa.</p>
       </div>
-      <p class="caveat">Esittelemme brändisi ja alustavan mainossuunnitelman taloyhtiön hallitukselle. Aikataulu ja toteutus vahvistetaan taloyhtiön hyväksynnän jälkeen.</p>
       <nav class="place-nav" aria-label="Esiteltävät kohteet">
-        <a href="#siltavuorenranta">Siltavuorenranta <small>Oikokatu 12</small></a>
-        <a href="#hakaniemi">Hakaniemen tori <small>Hakaniemen torikatu 4</small></a>
-        <a href="#taka-toolo">Taka-Töölö <small>Urheilukatu 40</small></a>
+        <a href="#siltavuorenranta">
+          <h2>Siltavuorenranta</h2>
+          <span class="card-address">Oikokatu 12</span>
+          <p class="card-description">Rantamaisema Hakaniemen ja Merihaan suuntaan.</p>
+          <span class="card-action">Tutustu kohteeseen</span>
+        </a>
+        <a href="#hakaniemi">
+          <h2>Hakaniemen tori</h2>
+          <span class="card-address">Hakaniemen torikatu 4</span>
+          <p class="card-description">Vanha kulmatalo Hakaniemen torin vieressä.</p>
+          <span class="card-action">Tutustu kohteeseen</span>
+        </a>
+        <a href="#taka-toolo">
+          <h2>Taka-Töölö</h2>
+          <span class="card-address">Urheilukatu 40</span>
+          <p class="card-description">Nordenskiöldinkadun katunäkymä Jäähallin vieressä.</p>
+          <span class="card-action">Tutustu kohteeseen</span>
+        </a>
       </nav>
+      <p class="caveat">Esittelemme brändisi ja alustavan mainossuunnitelman taloyhtiön hallitukselle. Aikataulu ja toteutus vahvistetaan taloyhtiön hyväksynnän jälkeen.</p>
     </section>
     <div class="locations">
       <article class="location" id="siltavuorenranta" aria-labelledby="siltavuorenranta-title">
@@ -157,21 +180,23 @@
   <section class="contact" id="yhteys" aria-labelledby="contact-title">
     <div class="wrap contact-inner">
       <div>
-        <h2 id="contact-title">Kiinnostuitko paikasta?</h2>
-        <p class="contact-copy">Kerro brändistäsi ja siitä, mikä kohteista kiinnostaa. Käydään läpi sen tämänhetkinen tilanne ja mahdolliset seuraavat askeleet.</p>
+        <h2 id="contact-title">Keskustellaan paikasta</h2>
+        <p class="contact-copy">Kerro, mikä kohteista kiinnostaa. Käydään läpi sen tilanne ja sopivat seuraavat askeleet.</p>
+        <p class="contact-note">Kohteen tiedustelu ei sido sinua. Etenemme taloyhtiön hyväksynnän pohjalta.</p>
       </div>
       <div>
         <div class="person">
-          <img src="/assets/footer/riku-nikulin.jpeg" alt="Riku Nikulin" width="88" height="88" loading="lazy">
+          <img src="../assets/footer/riku-nikulin.jpeg" alt="Riku Nikulin" width="96" height="96" loading="lazy">
           <div><p class="person-name">Riku Nikulin</p><p class="person-email">myynti@kattomainos.fi</p></div>
         </div>
-        <p class="contact-note">Kohteen tiedustelu ei sido sinua. Etenemme taloyhtiön hyväksynnän pohjalta.</p>
+        <a class="button contact-action" href="mailto:myynti@kattomainos.fi?subject=Helsingin%20kattomainospaikat">Lähetä viesti</a>
       </div>
     </div>
   </section>
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
+    <p class="footer-brand">Kattomainos.fi</p>
     <p>© 2026 Kattomainos.fi</p>
   </div>
 </footer>
