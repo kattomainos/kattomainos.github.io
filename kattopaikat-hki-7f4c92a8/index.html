@@ -34,34 +34,33 @@
     .header .button:hover{background:var(--blue)}
     .skip{position:fixed;top:-100px;left:20px;z-index:20;background:var(--paper);padding:12px 20px}
     .skip:focus{top:12px}
-    .shortlist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:64px;align-items:start;padding-top:40px;padding-bottom:80px}
-    .intro{position:sticky;top:120px;padding-block:12px 32px}
-    h1{font-size:46px;line-height:1.13;margin-bottom:32px}
-    .intro-copy{max-width:510px}
-    .intro-copy p+p{margin-top:20px}
+    .shortlist{padding-top:40px;padding-bottom:48px}
+    .intro{padding-bottom:32px}
+    h1{font-size:64px;line-height:1.13;margin-bottom:28px}
+    .intro-copy{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 64px}
+    .intro-copy .opening{grid-column:1 / -1}
     .intro-copy .opening{font-size:20px;line-height:1.6}
     .intro-copy .opportunity{font-weight:600}
-    .availability{margin-top:28px;color:var(--blue);font-size:16px;font-weight:700}
-    .caveat{margin-top:8px;color:var(--muted);max-width:510px}
-    .place-nav{display:grid;gap:4px;margin-top:28px}
+    .caveat{margin-top:28px;padding:20px 24px;background:var(--wash);color:var(--ink)}
+    .place-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
     .place-nav a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:8px 12px;color:var(--ink);font-weight:600;text-decoration:none;background:var(--ground);border-radius:4px}
     .place-nav a:hover,.place-nav a[aria-current="location"]{background:var(--wash);color:var(--blue)}
     .place-nav small{font-size:14px;font-weight:400}
-    .locations{min-width:0;background:var(--ground);padding-inline:32px}
-    .location{padding-block:36px 44px;scroll-margin-top:104px}
-    .location+.location{padding-top:48px}
+    .locations{min-width:0}
+    .location{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:center;padding-block:40px;scroll-margin-top:104px}
+    .location-details{min-width:0}
     .location h2{font-size:32px}
     .address{margin-top:10px;font-size:18px;font-weight:600;color:var(--blue);font-style:normal}
     .location-copy{margin-top:24px}
     .location-copy p+p{margin-top:16px}
-    .location .availability{margin-top:24px;color:var(--muted);font-size:14px;font-weight:600}
-    .map{margin-top:24px}
-    .map iframe{display:block;width:100%;height:280px;border:0;background:#e5e9ef;border-radius:4px}
+    .location .availability{margin-top:20px;color:var(--muted);font-size:14px;font-weight:600}
+    .map{min-width:0}
+    .map iframe{display:block;width:100%;height:360px;border:0;background:#e5e9ef;border-radius:4px}
     .map figcaption{margin-top:10px;font-size:14px}
     .map a{color:var(--blue)}
     .location .button{margin-top:24px}
     /* Reveal a gallery when the actual location photographs have been supplied. */
-    .location-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+    .location-gallery{display:grid;grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
     .location-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
     .location-gallery:has(> :only-child){grid-template-columns:minmax(0,1fr)}
     .contact{background:var(--wash);padding-block:64px}
@@ -74,13 +73,10 @@
     .person-email{margin-top:6px;overflow-wrap:anywhere}
     .contact-note{margin-top:24px;color:var(--muted);font-size:14px;max-width:540px}
     .footer{padding-block:24px;font-size:14px;color:var(--muted)}
-    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .footer a{color:var(--muted)}
-    @media(max-width:1150px){.wrap{padding-inline:32px}.shortlist,.contact-inner{gap:40px}h1{font-size:40px}.locations{padding-inline:24px}.place-nav small{display:none}}
-    @media(max-width:959px){.shortlist{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:32px;padding-bottom:56px}.intro{position:static;padding-block:0}.intro-copy,.caveat{max-width:650px}h1{font-size:48px}.place-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.place-nav a{justify-content:center;text-align:center;font-size:14px}.locations{padding-inline:32px}.location h2{font-size:32px}.map iframe{height:320px}.contact-inner{grid-template-columns:minmax(0,1fr);gap:32px}}
-    @media(max-width:599px){html{scroll-padding-top:88px}.wrap{padding-inline:20px}.header-inner{min-height:72px;gap:8px}.wordmark{font-size:20px}.header .button{min-height:44px;font-size:13px;padding:10px 12px}h1{font-size:32px;margin-bottom:24px}.intro-copy .opening{font-size:18px}.intro-copy p+p{margin-top:16px}.shortlist{padding-top:24px;gap:32px}.place-nav{grid-template-columns:minmax(0,1fr)}.place-nav a{justify-content:space-between;text-align:left;font-size:16px}.place-nav small{display:block}.locations{padding-inline:20px;margin-inline:-20px}.location{padding-block:32px 36px;scroll-margin-top:88px}.location+.location{padding-top:36px}.location h2{font-size:28px}.address{font-size:16px}.map iframe{height:260px}.location-gallery{grid-template-columns:minmax(0,1fr)}.contact{padding-block:48px}.contact h2{font-size:28px}.person{gap:16px}.person img{width:72px;height:72px}.person-email{font-size:14px}.footer-inner{display:grid;gap:8px}}
+    @media(max-width:1150px){.wrap{padding-inline:32px}.intro-copy,.location,.contact-inner{column-gap:40px}h1{font-size:48px}.place-nav small{display:none}}
+    @media(max-width:959px){.shortlist{padding-top:32px;padding-bottom:40px}.intro-copy{grid-template-columns:minmax(0,1fr);gap:16px}.intro{padding-bottom:16px}.place-nav{gap:8px}.place-nav a{justify-content:center;text-align:center;font-size:14px}.location{grid-template-columns:minmax(0,1fr);gap:28px}.map iframe{height:320px}.contact-inner{grid-template-columns:minmax(0,1fr);gap:32px}}
+    @media(max-width:599px){html{scroll-padding-top:88px}.wrap{padding-inline:20px}.header-inner{min-height:72px;gap:8px}.wordmark{font-size:20px}.header .button{min-height:44px;font-size:13px;padding:10px 12px}h1{font-size:32px;margin-bottom:24px}.intro-copy .opening{font-size:18px}.shortlist{padding-top:24px}.caveat{padding:16px;margin-top:24px}.place-nav{grid-template-columns:minmax(0,1fr)}.place-nav a{justify-content:space-between;text-align:left;font-size:16px}.place-nav small{display:block}.location{padding-block:32px;scroll-margin-top:88px}.location h2{font-size:28px}.address{font-size:16px}.map iframe{height:260px}.location-gallery{grid-template-columns:minmax(0,1fr)}.contact{padding-block:48px}.contact h2{font-size:28px}.person{gap:16px}.person img{width:72px;height:72px}.person-email{font-size:14px}}
     @media(max-width:359px){h1{font-size:28px}.place-nav small{font-size:13px}.person{gap:12px}.person img{width:64px;height:64px}}
-    @media(min-width:960px) and (max-height:850px){.intro{position:static}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
@@ -95,14 +91,13 @@
 <main id="sisalto">
   <div class="wrap shortlist">
     <section class="intro" aria-labelledby="page-title">
-      <h1 id="page-title">Helsingin<br>kattomainospaikat</h1>
+      <h1 id="page-title">Helsingin kattomainospaikat</h1>
       <div class="intro-copy">
         <p class="opening">Helsingin tunnetut kattomainospaikat tulevat harvoin tarjolle.</p>
         <p>Kaupungin kaupunkikuvalliset linjaukset rajaavat uusien paikkojen syntymistä, ja vakiintuneilla paikoilla mainostajat pysyvät usein vuosia.</p>
         <p class="opportunity">Nyt keskusteluihin voi avautua kolme kiinnostavaa paikkaa.</p>
       </div>
-      <p class="availability">Saatavuutta ei ole vielä vahvistettu.</p>
-      <p class="caveat">Saatavuus, aikataulu ja toteutus vahvistuvat vasta taloyhtiöiden kanssa käytävien neuvottelujen sekä kohdekohtaisten selvitysten jälkeen.</p>
+      <p class="caveat">Esittelemme brändisi ja alustavan mainossuunnitelman taloyhtiön hallitukselle. Aikataulu ja toteutus vahvistetaan taloyhtiön hyväksynnän jälkeen.</p>
       <nav class="place-nav" aria-label="Esiteltävät kohteet">
         <a href="#siltavuorenranta">Siltavuorenranta <small>Oikokatu 12</small></a>
         <a href="#hakaniemi">Hakaniemen tori <small>Hakaniemen torikatu 4</small></a>
@@ -111,49 +106,55 @@
     </section>
     <div class="locations">
       <article class="location" id="siltavuorenranta" aria-labelledby="siltavuorenranta-title">
+        <div class="location-details">
         <h2 id="siltavuorenranta-title">Siltavuorenranta</h2>
         <address class="address">Oikokatu 12, Helsinki</address>
         <div class="location-copy">
           <p>Kruununhaan legendaarinen mainossiluetti avautuu veden yli Hakaniemen ja Merihaan suuntaan. Katolla näkyvä tunnus voi tulla osaksi yhtä Helsingin tutuista rantamaisemista.</p>
           <p>Vastarannalta ja Hakaniemen sillalta avautuva näkymä antaa mainokselle tilaa erottua. Alue kehittyy, ja vastarannan uusi raitiotieyhteys on jo käytössä.</p>
         </div>
-        <div class="location-gallery" hidden data-location="oikokatu-12"></div>
-        <p class="availability">Mahdollisesti vapautumassa. Saatavuus vahvistetaan erikseen.</p>
+        <p class="availability">Mahdollisesti vapautumassa</p>
+        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Oikokatu%2012" aria-label="Kysy kohteesta Oikokatu 12">Kysy kohteesta</a>
+        </div>
         <figure class="map">
           <iframe src="https://maps.google.com/maps?hl=fi&amp;q=Oikokatu%2012%2C%20Helsinki&amp;z=15&amp;output=embed" title="Oikokatu 12, Helsinki Google Mapsissa" width="560" height="280" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Oikokatu%2012%2C%20Helsinki" target="_blank" rel="noopener noreferrer">Oikokatu 12 Google Mapsissa</a></figcaption>
         </figure>
-        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Oikokatu%2012" aria-label="Kysy kohteesta Oikokatu 12">Kysy kohteesta</a>
+        <div class="location-gallery" hidden data-location="oikokatu-12"></div>
       </article>
       <article class="location" id="hakaniemi" aria-labelledby="hakaniemi-title">
+        <div class="location-details">
         <h2 id="hakaniemi-title">Hakaniemen tori</h2>
         <address class="address">Hakaniemen torikatu 4, Helsinki</address>
         <div class="location-copy">
           <p>Näyttävä vanha kulmatalo Hakaniemen torin vieressä. Torin avoin kaupunkitila antaa kattomainokselle oman paikkansa näkymässä, keskellä elävää ja tunnistettavaa Helsinkiä.</p>
           <p>Torielämä, kauppahallin ympäristö ja alueen arkiset reitit tuovat brändin osaksi tuttua maisemaa. Tässä ympäristössä mainos voi kasvaa tunnukseksi, jonka ihmiset yhdistävät koko Hakaniemeen.</p>
         </div>
-        <div class="location-gallery" hidden data-location="hakaniemen-torikatu-4"></div>
-        <p class="availability">Mahdollisesti vapautumassa. Saatavuus vahvistetaan erikseen.</p>
+        <p class="availability">Mahdollisesti vapautumassa</p>
+        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Hakaniemen%20torikatu%204" aria-label="Kysy kohteesta Hakaniemen torikatu 4">Kysy kohteesta</a>
+        </div>
         <figure class="map">
           <iframe src="https://maps.google.com/maps?hl=fi&amp;q=Hakaniemen%20torikatu%204%2C%20Helsinki&amp;z=15&amp;output=embed" title="Hakaniemen torikatu 4, Helsinki Google Mapsissa" width="560" height="280" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Hakaniemen%20torikatu%204%2C%20Helsinki" target="_blank" rel="noopener noreferrer">Hakaniemen torikatu 4 Google Mapsissa</a></figcaption>
         </figure>
-        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Hakaniemen%20torikatu%204" aria-label="Kysy kohteesta Hakaniemen torikatu 4">Kysy kohteesta</a>
+        <div class="location-gallery" hidden data-location="hakaniemen-torikatu-4"></div>
       </article>
       <article class="location" id="taka-toolo" aria-labelledby="taka-toolo-title">
+        <div class="location-details">
         <h2 id="taka-toolo-title">Taka-Töölö</h2>
         <address class="address">Urheilukatu 40, Helsinki</address>
         <div class="location-copy">
           <p>Yksi Taka-Töölön klassisista kattomainospaikoista Urheilukadulla. Paikalta on erinomainen näkyvyys Nordenskiöldinkadun suuntaan.</p>
           <p>Pitkä katunäkymä antaa tunnukselle tilaa nousta esiin kattojen yläpuolelle. Brändille tämä on mahdollisuus jäädä osaksi Töölön arkea ja tuttua kaupunkikuvaa.</p>
         </div>
-        <div class="location-gallery" hidden data-location="urheilukatu-40"></div>
-        <p class="availability">Mahdollisesti vapautumassa. Saatavuus vahvistetaan erikseen.</p>
+        <p class="availability">Mahdollisesti vapautumassa</p>
+        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Urheilukatu%2040" aria-label="Kysy kohteesta Urheilukatu 40">Kysy kohteesta</a>
+        </div>
         <figure class="map">
           <iframe src="https://maps.google.com/maps?hl=fi&amp;q=Urheilukatu%2040%2C%20Helsinki&amp;z=15&amp;output=embed" title="Urheilukatu 40, Helsinki Google Mapsissa" width="560" height="280" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Urheilukatu%2040%2C%20Helsinki" target="_blank" rel="noopener noreferrer">Urheilukatu 40 Google Mapsissa</a></figcaption>
         </figure>
-        <a class="button" href="mailto:myynti@kattomainos.fi?subject=Kattomainospaikka%3A%20Urheilukatu%2040" aria-label="Kysy kohteesta Urheilukatu 40">Kysy kohteesta</a>
+        <div class="location-gallery" hidden data-location="urheilukatu-40"></div>
       </article>
     </div>
   </div>
@@ -168,7 +169,7 @@
           <img src="/assets/footer/riku-nikulin.jpeg" alt="Riku Nikulin" width="88" height="88" loading="lazy">
           <div><p class="person-name">Riku Nikulin</p><p class="person-email">myynti@kattomainos.fi</p></div>
         </div>
-        <p class="contact-note">Kohteen tiedustelu ei sido sinua. Saatavuus, toteutuksen edellytykset ja ehdot vahvistetaan aina erikseen.</p>
+        <p class="contact-note">Kohteen tiedustelu ei sido sinua. Etenemme taloyhtiön hyväksynnän pohjalta.</p>
       </div>
     </div>
   </section>
@@ -176,7 +177,6 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <p>© 2026 Kattomainos.fi</p>
-    <a href="https://www.hel.fi/static/rakvv/ohjeet/Mainoslaitteet_rakennuksissa.pdf" target="_blank" rel="noopener noreferrer">Helsingin ohje mainoslaitteista</a>
   </div>
 </footer>
 <script>
