@@ -64,9 +64,10 @@
     .map figcaption{margin-top:10px;font-size:14px}
     .map a{color:var(--blue)}
     .location .button{margin-top:24px}
-    /* Reveal a gallery when the actual location photographs have been supplied. */
     .location-gallery{display:grid;grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-    .location-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+    .location-gallery img{width:100%;height:auto;object-fit:contain;border-radius:4px}
+    .location-gallery figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+    .location-gallery a{color:var(--blue)}
     .location-gallery:has(> :only-child){grid-template-columns:minmax(0,1fr)}
     .contact{background:var(--ink);color:var(--paper);padding-block:56px 40px}
     .contact-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:80px}
@@ -143,7 +144,14 @@
           <iframe src="https://maps.google.com/maps?hl=fi&amp;q=Oikokatu%2012%2C%20Helsinki&amp;z=15&amp;output=embed" title="Oikokatu 12, Helsinki Google Mapsissa" width="560" height="280" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Oikokatu%2012%2C%20Helsinki" target="_blank" rel="noopener noreferrer">Oikokatu 12 Google Mapsissa</a></figcaption>
         </figure>
-        <div class="location-gallery" hidden data-location="oikokatu-12"></div>
+        <div class="location-gallery" data-location="oikokatu-12">
+          <figure>
+            <a href="../assets/kattopaikat/siltavuorenranta-arvioitu-nakyvyys.jpg" target="_blank" rel="noopener noreferrer" aria-label="Avaa Siltavuorenrannan näkyvyyskuva täysikokoisena">
+              <img src="../assets/kattopaikat/siltavuorenranta-arvioitu-nakyvyys.jpg" alt="Siltavuorenrannan kaksi merkittyä mainospaikkaa ja pinkillä korostettu arvioitu näkyvyysalue." width="2097" height="750" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Siltavuorenrannan kaksi mainospaikkaa ja arvioitu näkyvyysalue. <a href="../assets/kattopaikat/siltavuorenranta-arvioitu-nakyvyys.jpg" target="_blank" rel="noopener noreferrer">Avaa suurempana</a></figcaption>
+          </figure>
+        </div>
       </article>
       <article class="location" id="hakaniemi" aria-labelledby="hakaniemi-title">
         <div class="location-details">
@@ -159,7 +167,14 @@
           <iframe src="https://maps.google.com/maps?hl=fi&amp;q=Hakaniemen%20torikatu%204%2C%20Helsinki&amp;z=15&amp;output=embed" title="Hakaniemen torikatu 4, Helsinki Google Mapsissa" width="560" height="280" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Hakaniemen%20torikatu%204%2C%20Helsinki" target="_blank" rel="noopener noreferrer">Hakaniemen torikatu 4 Google Mapsissa</a></figcaption>
         </figure>
-        <div class="location-gallery" hidden data-location="hakaniemen-torikatu-4"></div>
+        <div class="location-gallery" data-location="hakaniemen-torikatu-4">
+          <figure>
+            <a href="../assets/kattopaikat/hakaniemi-arvioitu-nakyvyys.jpg" target="_blank" rel="noopener noreferrer" aria-label="Avaa Hakaniemen näkyvyyskuva täysikokoisena">
+              <img src="../assets/kattopaikat/hakaniemi-arvioitu-nakyvyys.jpg" alt="Hakaniemen torikatu 4:n mainospaikka ja pinkillä korostettu arvioitu näkyvyysalue Hakaniemen torilla." width="1832" height="858" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Hakaniemen torikatu 4:n arvioitu näkyvyysalue. <a href="../assets/kattopaikat/hakaniemi-arvioitu-nakyvyys.jpg" target="_blank" rel="noopener noreferrer">Avaa suurempana</a></figcaption>
+          </figure>
+        </div>
       </article>
       <article class="location" id="taka-toolo" aria-labelledby="taka-toolo-title">
         <div class="location-details">
